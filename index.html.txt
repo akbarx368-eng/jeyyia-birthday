@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Jeyyia ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+overflow-x:hidden;
+background:linear-gradient(135deg,#ffd6e8,#ffeaf4,#fff4f8);
+min-height:100vh;
+color:#444;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+position:relative;
+}
+
+.hero h1{
+font-family:'Great Vibes',cursive;
+font-size:4rem;
+color:#ff4f8b;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-top:15px;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:#ff6fa8;
+color:white;
+font-size:1rem;
+cursor:pointer;
+box-shadow:0 10px 30px rgba(255,105,180,.4);
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.section{
+padding:70px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+/* LETTER */
+
+.letter{
+background:white;
+padding:40px;
+border-radius:30px;
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+line-height:2;
+font-size:1rem;
+}
+
+.letter h2{
+text-align:center;
+font-family:'Great Vibes',cursive;
+font-size:3rem;
+color:#ff5d97;
+margin-bottom:20px;
+}
+
+/* SLIDESHOW */
+
+.gallery{
+margin-top:50px;
+text-align:center;
+}
+
+.gallery img{
+width:320px;
+max-width:90%;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+transition:.5s;
+}
+
+/* FOOTER */
+
+.footer{
+text-align:center;
+padding:80px 20px;
+}
+
+.footer h2{
+font-family:'Great Vibes',cursive;
+font-size:4rem;
+color:#ff4f8b;
+}
+
+.footer p{
+margin-top:15px;
+font-size:1.1rem;
+}
+
+/* LOVE */
+
+.heart{
+position:fixed;
+color:#ff5b99;
+font-size:20px;
+animation:float 6s linear infinite;
+pointer-events:none;
+z-index:999;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+/* ROSE */
+
+.rose{
+position:fixed;
+top:-50px;
+font-size:25px;
+animation:fall 10s linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px) rotate(0deg);
+}
+100%{
+transform:translateY(120vh) rotate(360deg);
+}
+}
+
+.music{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#ff69a5;
+color:white;
+padding:12px 20px;
+border-radius:30px;
+cursor:pointer;
+z-index:999;
+}
+
+.hidden{
+display:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music" onclick="playMusic()">
+🎵 Play Music
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Happy Birthday</h1>
+
+<h1>Jeyyia ❤️</h1>
+
+<p>
+A Special Gift Made With Love 🌹
+</p>
+
+<button class="btn" onclick="openGift()">
+Open Your Birthday Surprise 🎁
+</button>
+
+</section>
+
+<!-- CONTENT -->
+
+<div id="content" class="hidden">
+
+<section class="section">
+
+<div class="gallery">
+<img id="slide" src="images/foto1.jpg">
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="letter">
+
+<h2>To My Dearest Jeyyia 🌸</h2>
+
+<p>
+
+Happy Birthday to the sweetest, cutest, most precious girl, Jeyyia. 🎂🩷
+
+Hari ini adalah hari yang spesial banget karena hari ini adalah hari dimana seseorang yang begitu berharga lahir ke dunia.
+
+Dan jujur aja, aku seneng banget karena semesta mempertemukan aku sama kamu.
+
+Kadang aku masih heran...
+
+Dari miliaran manusia di dunia ini, kok bisa ya aku dipertemukan dengan seseorang yang lucunya kebangetan, ngeselinnya juga kebangetan, tapi tetap jadi salah satu orang favoritku. 😤🩷
+
+Aku tahu kita sudah melewati banyak hal bersama.
+
+Ada masa-masa yang bikin ketawa.
+
+Ada masa-masa yang bikin sedih.
+
+Ada masa-masa yang bikin semuanya terasa rumit.
+
+Tapi dari semua itu, satu hal yang nggak pernah berubah adalah rasa syukurku karena pernah mengenal kamu.
+
+🌹
+
+Jeyyia...
+
+Kamu mungkin nggak sadar seberapa berartinya dirimu.
+
+Kamu mungkin sering merasa kurang.
+
+Sering overthinking.
+
+Sering memikirkan banyak hal sampai capek sendiri.
+
+Tapi percayalah...
+
+Kamu jauh lebih hebat daripada yang kamu pikirkan.
+
+Aku suka cara kamu tersenyum.
+
+Aku suka cara kamu menjadi diri sendiri.
+
+Aku suka bagaimana kamu bisa membuat hari yang biasa jadi terasa lebih menyenangkan.
+
+Dan walaupun kadang kamu ngeselin...
+
+tetap aja aku nggak bisa berhenti peduli sama kamu. 😭❤️
+
+🌸
+
+Di umur yang baru ini...
+
+Aku berharap semua mimpi kamu terwujud.
+
+Semua doa kamu dikabulkan.
+
+Semua usaha kamu menghasilkan hal-hal baik.
+
+Semoga kamu selalu sehat.
+
+Selalu bahagia.
+
+Selalu dilindungi.
+
+Selalu dikelilingi orang-orang baik.
+
+Dan semoga tidak ada satu hari pun dimana kamu merasa sendirian.
+
+Karena kamu berhak mendapatkan semua hal baik yang ada di dunia ini.
+
+🌹💖🌹
+
+Terima kasih untuk semua cerita.
+
+Terima kasih untuk semua tawa.
+
+Terima kasih untuk semua kenangan.
+
+Dan terima kasih karena sudah menjadi Jeyyia.
+
+Karena kalau bukan Jeyyia...
+
+semuanya nggak akan terasa sama.
+
+🎂❤️
+
+Happy Birthday, Jeyyia.
+
+I Love You So Much.
+
+Forever cheering for you.
+
+🌸💖🌹✨
+
+</p>
+
+</div>
+
+</section>
+
+<section class="footer">
+
+<h2>Happy Birthday Jeyyia 🌹</h2>
+
+<p>
+May all your dreams come true ❤️
+</p>
+
+</section>
+
+</div>
+
+<script>
+
+function openGift(){
+
+document.getElementById("content").classList.remove("hidden");
+
+window.scrollTo({
+top:window.innerHeight,
+behavior:"smooth"
+});
+
+playMusic();
+
+}
+
+/* MUSIC */
+
+function playMusic(){
+document.getElementById("music").play();
+}
+
+/* SLIDESHOW */
+
+const photos = [
+
+"images/foto1.jpg",
+"images/foto2.jpg",
+"images/foto3.jpg",
+"images/foto4.jpg",
+"images/foto5.jpg",
+"images/foto6.jpg",
+"images/foto7.jpg",
+"images/foto8.jpg"
+
+];
+
+let current=0;
+
+setInterval(()=>{
+
+current++;
+
+if(current>=photos.length){
+current=0;
+}
+
+document.getElementById("slide").src=photos[current];
+
+},3000);
+
+/* LOVE */
+
+setInterval(()=>{
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(20+Math.random()*30)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+
+},300);
+
+/* ROSE */
+
+setInterval(()=>{
+
+const rose=document.createElement("div");
+
+rose.className="rose";
+
+rose.innerHTML="🌹";
+
+rose.style.left=Math.random()*100+"vw";
+
+rose.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(rose);
+
+setTimeout(()=>{
+rose.remove();
+},10000);
+
+},700);
+
+</script>
+
+</body>
+</html>
